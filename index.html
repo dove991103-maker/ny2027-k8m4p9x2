@@ -14,7 +14,7 @@ button{border:0;background:none;padding:0}
 button:focus-visible,a:focus-visible{outline:2px solid white;outline-offset:4px}
 [hidden]{display:none!important}
 #view,#glass,#sparks,.cinema,video,section,.rim{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-#view{background:url('https://testingcf.jsdelivr.net/gh/dove991103-maker/ny2027-k8m4p9x2@bfde2c6/media/kl.jpg') center 60%/cover;filter:saturate(1.1);z-index:-4}
+#view{background:url('https://testingcf.jsdelivr.net/gh/dove991103-maker/ny2027-k8m4p9x2@c9a9dccd843765c4634fb0987db359d1b73eecf2/media/kl.jpg') center 60%/cover;filter:saturate(1.1);z-index:-4}
 #glass{z-index:-3;background:linear-gradient(180deg,#0e061da8,#21123b44 30%,#140a299d 70%,#0a0516ec),radial-gradient(ellipse 74% 86% at 48% 56%,#2306402b,#080211aa 90%)}
 #sparks{z-index:4}
 nav,footer{display:flex;align-items:center;justify-content:space-between;position:absolute;z-index:6;left:4.3vw;right:4.3vw}
@@ -146,7 +146,7 @@ main[data-state="end"] #sparks{z-index:3}
 @media(prefers-reduced-motion:reduce){.focus #stage{transform:none}}
 </style><style>
 main{height:100dvh}
-#full{background:#0a0314 url("https://testingcf.jsdelivr.net/gh/dove991103-maker/ny2027-k8m4p9x2@bfde2c6/media/end.jpg") 69% 48%/cover no-repeat}
+#full{background:#0a0314 url("https://testingcf.jsdelivr.net/gh/dove991103-maker/ny2027-k8m4p9x2@c9a9dccd843765c4634fb0987db359d1b73eecf2/media/end.jpg") 69% 48%/cover no-repeat}
 #view{transition:opacity .55s}
 #home .actions{flex-wrap:wrap}
 #home #status{min-height:1.5em;padding-inline:1.3rem;font-size:14px}
@@ -210,11 +210,11 @@ main{height:100dvh}
 </style></head><body><main id="scene" data-state="home">
 <div id="view"></div><div id="glass"></div>
 <div id="pair">
- <div id="left"><video id="light" preload="auto" muted playsinline src="https://testingcf.jsdelivr.net/gh/dove991103-maker/ny2027-k8m4p9x2@bfde2c6/media/kl-lights.mp4" data-fb="media/kl-lights.mp4"></video><video id="her" preload="auto" muted playsinline src="https://testingcf.jsdelivr.net/gh/dove991103-maker/ny2027-k8m4p9x2@bfde2c6/media/wife.mp4" data-fb="media/wife.mp4"></video><div id="count">
+ <div id="left"><video id="light" preload="auto" muted playsinline src="https://testingcf.jsdelivr.net/gh/dove991103-maker/ny2027-k8m4p9x2@c9a9dccd843765c4634fb0987db359d1b73eecf2/media/kl-lights.mp4" data-fb="media/kl-lights.mp4"></video><video id="her" preload="auto" muted playsinline src="https://testingcf.jsdelivr.net/gh/dove991103-maker/ny2027-k8m4p9x2@c9a9dccd843765c4634fb0987db359d1b73eecf2/media/wife.mp4" data-fb="media/wife.mp4"></video><div id="count">
 <svg id="ring" viewBox="0 0 500 500"><circle cx="250" cy="250" r="233" stroke="#fff" stroke-opacity=".19"/><circle cx="250" cy="250" r="220" stroke="#e1cdff" stroke-opacity=".5" pathLength="360" stroke-dasharray=".7 5.3" stroke-width="5"/><circle id="sweep" cx="250" cy="250" r="233" pathLength="100" stroke="#e1c5ff" stroke-width="2.8" stroke-linecap="round" transform="rotate(-90 250 250)"/><g id="lamp" fill="#fff" style="filter:drop-shadow(0 0 8px #d999ff)"><circle cx="250" cy="17" r="5.3"/></g></svg>
 <div class="huge" id="num">10</div><div class="mono" id="caption" aria-label="三支应援棒"><i></i><i></i><i></i></div></div>
 <div id="bigmsg" class="huge">2027</div></div>
- <div id="right"><video id="stage" preload="auto" playsinline webkit-playsinline aria-label="跨年倒数与同一拍 · 返场"></video><video id="short" preload="none" playsinline hidden src="https://testingcf.jsdelivr.net/gh/dove991103-maker/ny2027-k8m4p9x2@bfde2c6/media/j-hope.mp4" data-fb="media/j-hope.mp4"></video></div>
+ <div id="right"><video id="stage" preload="auto" playsinline webkit-playsinline aria-label="跨年倒数与同一拍 · 返场"></video><video id="short" preload="none" playsinline hidden src="https://testingcf.jsdelivr.net/gh/dove991103-maker/ny2027-k8m4p9x2@c9a9dccd843765c4634fb0987db359d1b73eecf2/media/j-hope.mp4" data-fb="media/j-hope.mp4"></video></div>
 </div>
 <div class="cinema" id="full"></div>
 <canvas aria-hidden="true" id="sparks"></canvas>
@@ -242,10 +242,9 @@ const scene=$('scene'),mainFilm=$('stage'),wishFilm=$('short'),lights=$('light')
 let stage=mainFilm,offset=0
 const clock=Date.parse('2027-01-01T00:00:00+08:00')
 
-const CDN='https://testingcf.jsdelivr.net/gh/dove991103-maker/ny2027-k8m4p9x2@bfde2c6/'
 const sources=[
- CDN+'mv/encore.m3u8',
- 'https://gcore.jsdelivr.net/gh/dove991103-maker/ny2027-k8m4p9x2@bfde2c6/mv/encore.m3u8',
+ 'mv/encore-cf.m3u8',
+ 'mv/encore-gc.m3u8',
  'mv/encore.m3u8'
 ]
 let srcIdx=0
